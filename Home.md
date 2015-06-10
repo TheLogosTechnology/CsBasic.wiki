@@ -1,5 +1,4 @@
 # Welcome to Logos C# Basic repo wiki!
-
 This repository consists of tutorial and sample projects based on [an introductory C# book](https://github.com/TheLogosTechnology/CsBasic/wiki/The-Book), with substantial customization and addition along the time. It also serves as a reference for myself both in development and in tutoring other peers. 
 
 In case you are wondering, I make the following table of contents according to the book to pay my tribute to the authors, although some chapters do not have corresponding code samples, and some chapters are not covered by the book and added by me. 
@@ -10,8 +9,13 @@ Feel free to peek into the code, copy for your own use, or whatever. Cheers!
 
 # Table of Contents
 Chapter 1: Overview (no code)
+
 Chapter 2: SDK
+
 Chapter 3: Data Types
+
 ...
+
 Chapter 20: File I/O
+
 ...
