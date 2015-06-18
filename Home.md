@@ -10,9 +10,11 @@ Feel free to peek into the code, copy for your own use, or whatever. Cheers!
 # Table of Contents
 Chapter 1: Overview (no code)
 
-Chapter 2: SDK
+Chapter 2: SDK/Intro
 
 Chapter 3: Data Types
+
+Chapter 4: Modifiers
 
 ...
 
