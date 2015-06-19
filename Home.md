@@ -16,6 +16,8 @@ Chapter 3: Data Types
 
 Chapter 4: Modifiers
 
+Chapter 5: Statements
+
 ...
 
 Chapter 20: File I/O
