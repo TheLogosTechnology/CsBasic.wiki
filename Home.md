@@ -18,6 +18,14 @@ Chapter 4: Modifiers
 
 Chapter 5: Statements
 
+Chapter 6: Parameters
+
+Chapter 7: Namespaces
+
+Chapter 8: Operator Keywords
+
+Chapter 9: Conversion Keywords
+
 ...
 
 Chapter 20: File I/O
