@@ -26,6 +26,12 @@ Chapter 8: Operator Keywords
 
 Chapter 9: Conversion Keywords
 
+Chapter 10: Access Keywords 
+
+Chapter 11: Operators
+
+Chapter 12: Attributes
+
 ...
 
 Chapter 20: File I/O
