@@ -40,6 +40,10 @@ Chapter 15: Main() Method
 
 Chapter 16: Property
 
+Chapter 17: Indexer
+
+Chapter 18: XML Document
+
 ...
 
 Chapter 20: File I/O
