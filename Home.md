@@ -12,25 +12,33 @@ Chapter 1: Overview (no code)
 
 Chapter 2: SDK/Intro
 
-Chapter 3: Data Types
+Chapter 3: Data Type
 
-Chapter 4: Modifiers
+Chapter 4: Modifier
 
-Chapter 5: Statements
+Chapter 5: Statement
 
-Chapter 6: Parameters
+Chapter 6: Parameter
 
-Chapter 7: Namespaces
+Chapter 7: Namespace
 
-Chapter 8: Operator Keywords
+Chapter 8: Operator Keyword
 
-Chapter 9: Conversion Keywords
+Chapter 9: Conversion Keyword
 
-Chapter 10: Access Keywords 
+Chapter 10: Access Keyword
 
-Chapter 11: Operators
+Chapter 11: Operator
 
-Chapter 12: Attributes
+Chapter 12: Attribute
+
+Chapter 13: Preprocessor Directive
+
+Chapter 14: Array
+
+Chapter 15: Main() Method
+
+Chapter 16: Property
 
 ...
 
